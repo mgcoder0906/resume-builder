@@ -1,11 +1,56 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Resume Builder</title>
 </head>
+
 <body>
-<h1>My Resume Builder</h1> 
+    <header>
+        <h1>Resume Builder</h1>
+        <p>Build a clean and simple resume in minutes!</p>
+    </header>
+
+    <main>
+        <section id="form-section">
+            <h2>Enter your details here</h2>
+            <form id="resume-form">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" placeholder="e.g. Medhansh Gupta">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="e.g. you@example.com">
+
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" placeholder="e.g. +91 9876543210">
+
+                <label for="education">Education</label>
+                <input type="text" id="education" placeholder="e.g. B.Tech SE, DTU">
+
+                <label for="skills">Skills</label>
+                <textarea id="skills" placeholder="e.g. C++, HTML, Git"></textarea>
+            </form>
+        </section>
+
+        <section id="preview-section">
+            <h2>Resume Preview</h2>
+            <div id="resume-preview">
+                <h3 id="preview-name">Your Name</h3>
+                <p id="preview-contact">email@example.com | +91 9876543210</p>
+
+                <h4>Education</h4>
+                <p id="preview-education">Your Education</p>
+
+                <h4>Skills</h4>
+                <p id="preview-skills">Your Skills</p>
+            </div>
+        </section>
+    </main>
+
+
 </body>
+
 </html>
