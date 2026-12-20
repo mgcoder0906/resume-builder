@@ -32,12 +32,21 @@
 
                 <label for="skills">Skills</label>
                 <textarea id="skills" placeholder="e.g. C++, HTML, Git"></textarea>
+
+                <label for="projects">Projects</label>
+                <textarea id="projects" placeholder="e.g. Resume Builder - Built with HTML, CSS & JS"></textarea>
             </form>
         </section>
 
         <section id="preview-section">
             <h2>Resume Preview</h2>
-            <div id="resume-preview">
+
+            <div id="template-switcher">
+                <button type="button" id="btn-classic">Classic</button>
+                <button type="button" id="btn-modern">Modern</button>
+            </div>
+
+            <div id="resume-preview" class="template-classic">
                 <h3 id="preview-name">Your Name</h3>
                 <p id="preview-contact">email@example.com | +91 9876543210</p>
 
@@ -46,6 +55,9 @@
 
                 <h4>Skills</h4>
                 <p id="preview-skills">Your Skills</p>
+
+                <h4>Projects</h4>
+                <p id="preview-projects">Your Projects</p>
             </div>
         </section>
     </main>
