@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume Builder</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
@@ -14,7 +15,7 @@
         <p>Build a clean and simple resume in minutes!</p>
     </header>
 
-    <main>
+    <main id="app layout">
         <section id="form-section">
             <h2>Enter your details here</h2>
             <form id="resume-form">
@@ -35,6 +36,9 @@
 
                 <label for="projects">Projects</label>
                 <textarea id="projects" placeholder="e.g. Resume Builder - Built with HTML, CSS & JS"></textarea>
+
+                <label for="experience">Experience</label>
+                <textarea id="experience" placeholder="e.g. Web Dev Intern, SSE DTU"></textarea>
             </form>
         </section>
 
@@ -58,10 +62,14 @@
 
                 <h4>Projects</h4>
                 <p id="preview-projects">Your Projects</p>
+
+                <h4>Experience</h4>
+                <p id="preview-experience">Your Experience</p>
             </div>
         </section>
     </main>
 
+   
 
 </body>
 
