@@ -38,19 +38,35 @@
                 <label for="projects">Projects</label>
                 <textarea id="projects" placeholder="e.g. Resume Builder - Built with HTML, CSS & JS"></textarea>
 
-                <label for="experience">Experience</label>
-                <textarea id="experience" placeholder="e.g. Web Dev Intern, SSE DTU"></textarea>
+                <div id="experience-list"></div>
+                <button type="button" id="add-experience">+ Add Experience</button>
             </form>
         </section>
 
         <section id="preview-section">
             <h2>Resume Preview</h2>
 
+           
             <div id="template-switcher">
                 <button type="button" id="btn-classic">Classic</button>
                 <button type="button" id="btn-modern">Modern</button>
+                <button id="btn-print" type="button">Download PDF</button>
             </div>
 
+            <div id="customizer">
+                <label for="accent-color">Accent Colour</label>
+                <input id="accent-color" type="color" value="#1e293b">
+
+                <label for="font-select">Font</label>
+                <select id="font-select">
+                    <option value="Georgia, serif">Serif (Classic)</option>
+                    <option value="Arial, sans-serif">Sans-Serif (Modern)</option>
+                    <option value="'Courier New', monospace">Monospace</option>
+                </select>
+            </div>
+
+
+            
             <div id="resume-preview" class="template-classic">
                 <h3 id="preview-name">Your Name</h3>
                 <p id="preview-contact">email@example.com | +91 9876543210</p>
@@ -70,7 +86,7 @@
         </section>
     </main>
 
-   
+
 
 </body>
 
